@@ -1,15 +1,40 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
 import Slider from "react-slick";
 import "./YtSlider.css";
 import ArrowRight from "./ArrowRight.svg";
 import ArrowLeft from "./ArrowLeft.svg";
 
 const ytIdeas = [
-  "ayBApn0SnS0",
-  "zLro71sgg6s",
-  "R2kfRjYaHfw",
-  "SeDxW8CLlC4",
-  "8v2HBz-amRA",
+  {
+    id: "ayBApn0SnS0",
+    title: "BHAKTI SHASTRI Upadeshamrtam Sloka 1 PART 1",
+    thumbnail: "https://img.youtube.com/vi/ayBApn0SnS0/maxresdefault.jpg",
+  },
+  {
+    id: "zLro71sgg6s",
+    title: "BHAKTI SHASTRI Upadeshamrtam Sloka 1 PART 2",
+    thumbnail: "https://img.youtube.com/vi/zLro71sgg6s/maxresdefault.jpg",
+  },
+  {
+    id: "R2kfRjYaHfw",
+    title: "BHAKTI SHASTRI Upadeshamrtam Sloka 1 PART 3",
+    thumbnail: "https://img.youtube.com/vi/R2kfRjYaHfw/maxresdefault.jpg",
+  },
+  {
+    id: "SeDxW8CLlC4",
+    title: "BHAKTI SHASTRI Upadeshamrtam Sloka 2",
+    thumbnail: "https://img.youtube.com/vi/SeDxW8CLlC4/maxresdefault.jpg",
+  },
+  {
+    id: "0RHUMLEgSb0",
+    title: "BHAKTI SHASTRI Upadeshamrtam Sloka 3",
+    thumbnail: "https://img.youtube.com/vi/0RHUMLEgSb0/maxresdefault.jpg",
+  },
+  {
+    id: "8v2HBz-amRA",
+    title: "BHAKTI SHASTRI Upadeshamrtam Sloka 4",
+    thumbnail: "https://img.youtube.com/vi/8v2HBz-amRA/maxresdefault.jpg",
+  },
 ];
 
 const NextArrow = (props) => {
@@ -21,7 +46,7 @@ const NextArrow = (props) => {
         ...style,
         position: "absolute",
         top: "35%",
-        right: "-05%",
+        right: "-5%",
       }}
       onClick={onClick}
     >
@@ -39,7 +64,7 @@ const PrevArrow = (props) => {
         ...style,
         position: "absolute",
         top: "35%",
-        left: "-05%",
+        left: "-5%",
         zIndex: "2",
       }}
       onClick={onClick}
@@ -50,34 +75,6 @@ const PrevArrow = (props) => {
 };
 
 const YouTubeSlider = () => {
-  const [ytvideos, setYtVideos] = useState([]);
-
-  useEffect(() => {
-    const getAllVideoDetails = async (id) => {
-      const res = await fetch(
-        `https://www.googleapis.com/youtube/v3/videos?part=id%2C+snippet&id=${id}&key=AIzaSyAz3vrGRPyoWif1pgGxBdUuWItE1CVwLEU`
-      );
-      const data = await res.json();
-      return data?.items[0].snippet;
-    };
-
-    const fetchAllData = async () => {
-      let datas = [];
-      for (const x of ytIdeas) {
-        const r = await getAllVideoDetails(x);
-        datas.push({
-          id: x,
-          title: r.title,
-          publishedAt: r.publishedAt,
-          thumbnail: r.thumbnails?.maxres,
-        });
-      }
-      setYtVideos(datas);
-    };
-
-    fetchAllData();
-  }, []);
-
   const settings = {
     dots: false,
     infinite: true,
@@ -99,23 +96,22 @@ const YouTubeSlider = () => {
   return (
     <div className="youtube-slider-container pb-4">
       <Slider {...settings}>
-        {ytvideos.map((video, index) => (
+        {ytIdeas.map((video, index) => (
           <div key={index} className="video-slide">
             <div className="ytCard">
               <a
-                href={`https://www.youtube.com/watch?v=${video?.id}`}
+                href={`https://www.youtube.com/watch?v=${video.id}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ textDecoration: "none" }}
               >
                 <img
-                  src={video?.thumbnail.url}
-                  alt={video?.title}
+                  src={video.thumbnail}
+                  alt={video.title}
                   className="video-thumbnail"
                 />
                 <div className="bottomCard">
-                  <h3 className="video-title">{video?.title}</h3>
-                  {/* <p className="video-meta"></p> */}
+                  <h3 className="video-title">{video.title}</h3>
                 </div>
               </a>
             </div>

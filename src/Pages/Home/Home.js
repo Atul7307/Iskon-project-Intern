@@ -120,11 +120,13 @@ function Home() {
 
         {/* Joining the Family of Lord Krishna */}
         <div
-          className="w-full  p-6 md:p-8 flex flex-col md:flex-row gap-3 justify-center items-center my-3 md:my-5 relative"
+          className="w-full  p-6 md:p-8 flex flex-col md:flex-row gap-3 justify-center items-center   relative"
           style={
             {
               background: `url(${lord})`,
-              backgroundSize: "cover"
+              backgroundSize: "cover",
+              backgroundPosition: "start",
+              marginTop:"3%"
             }
           }
         >
@@ -147,6 +149,8 @@ function Home() {
           )}
           <div className="w-full md:w-[50%] "
             style={{
+              // textShadow:
+              //   "-1px -1px 0 yellow, 1px -1px 0 yellow, -1px 1px 0 yellow, 1px 1px 0 yellow",
               textShadow:
                 "-1px -1px 0 #C61D21, 1px -1px 0 #C61D21, -1px 1px 0 #C61D21, 1px 1px 0 #C61D21",
 
@@ -154,13 +158,13 @@ function Home() {
           ><span className="text-[#600e10]/90 text-2xl md:text-7xl font-normal font-['DM Serif Display'] md:leading-[116px] font-bold block text-start uppercase">Join the family of<br /></span>
             <span className="text-[#600e10]/90 text-4xl md:text-8xl font-normal font-['DM Serif Display'] md:leading-[116px] font-[750] md:font-extrabold">LORD KRISHNA</span>
           </div>
-          <div className="w-[90%] md:w-[45%] grid grid-cols-1 md:grid-cols-2 gap-2 place-content-around">
+          <div className="w-[95%] md:w-[45%] grid grid-cols-1 md:grid-cols-2 gap-10 place-content-around my-32">
             {
               datas.map((data) => {
                 return (
-                  <div className=" bg-[#f9eadb]/90 rounded-[10px] border-2 border-[#c61d21] flex gap-4 items-center p-2">
+                  <div className=" bg-[#f9eadb]/90 rounded-[10px] border-2 border-[#c61d21] flex gap-4 items-center p-4 hover:scale-105 hover:bg-[#fbd3ab] transition">
                     <img src={data.img} alt="" className="w-[50px] h-[50px] " />
-                    <Link className="text-[#600e10] text-sm font-bold font-['Lato']  m-0 text-start uppercase no-underline hover:underline" onClick={() =>
+                    <Link className="text-[#600e10] text-base font-bold font-['Lato']  m-0 text-start uppercase no-underline hover:underline" onClick={() =>
                       setIsOpen({
                         status: true,
                         data: data.id,
@@ -178,7 +182,7 @@ function Home() {
         </div>
 
 
-
+            {/* Explore more */}
         <div className="discover-more">
           <h1>Explore More</h1>
           <div className="discover-items">
@@ -266,6 +270,7 @@ function Home() {
           </div>
         </div>
 
+            {/* Must Watch */}
         <div className="mustWatch md:pt-4 pb-4">
           <h1>Must Watch</h1>
           <YouTubeSlider />

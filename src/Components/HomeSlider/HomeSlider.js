@@ -18,7 +18,7 @@ const HomeSlider = () => {
     pauseOnHover: false, 
   };
 
-  const images = [image1];
+  const images = [image1, image2];
 
   return (
     <div className="slider-container">
@@ -28,7 +28,7 @@ const HomeSlider = () => {
             <img
               src={img}
               alt={`Slide ${index}`}
-              className={`slider-image`}
+              className={`slider-image w-full  h-full`}
             />
           </div>
         ))}

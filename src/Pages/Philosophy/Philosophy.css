@@ -2,7 +2,8 @@
   background: url("./assets/images/pageBg.png");
   background-repeat: no-repeat;
   background-size: cover;
-  padding-bottom: 4rem;
+  padding-bottom: 5rem;
+  margin-top: 1rem;
 }
 
 .philosophy-img {
@@ -18,3 +19,5 @@
     padding: 20px 0 40px 0;
   }
 }
+
+

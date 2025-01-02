@@ -12,10 +12,12 @@ import insta from "./assets/image/Instagram.png";
 import facebook from "./assets/image/Facebook Circled.png";
 import youtube from "./assets/image/YouTube.png";
 import linkedin from "./assets/image/LinkedIn.png";
-import { Link } from "react-router-dom";
+import {Link, useNavigate } from "react-router-dom";
 import "./Footer.css";
 
+
 function Footer() {
+  const navigate = useNavigate();
   return (
     <section>
       <div className="row pt-4 align-items-center justify-content-between gap-3 w-[90%] mx-auto">
@@ -68,26 +70,31 @@ function Footer() {
         <div className="col-12 col-lg-3">
           <div className="Box">
             <h1 className="textHead">QUICK LINKS</h1>
-            <div className="item-text" style={{ padding: "10px 15px" }}>
+            <div className="item-text cursor-pointer" style={{ padding: "10px 15px" }}>
               <img
                 className="item-img"
                 src={itemImg1}
                 alt="Item1"
                 style={{ width: "45px", height: "45px", marginInlineStart: 6 }}
               />
-              <h3 className="text">Daily Darshan</h3>
+              <a href="https://chat.whatsapp.com/LLGNidlvgoCBc0jeiwFvQ5" target="_blank"  className="text no-underline"> Daily Darshan</a>
             </div>
-            <div className="item-text">
+            <div className="item-text cursor-pointer">
               <img className="item-img" src={itemImg2} alt="Item2" />
-              <h3 className="text">Temple Schedule</h3>
+              <h3  onClick={() => {
+              navigate("/Arti")
+              window.scrollTo(0, 0)
+              }}
+              className="text">Temple Schedule</h3>
             </div>
-            <div className="item-text">
-              <img className="item-img" src={itemImg3} alt="Item3" />
-              <h3 className="text">Vaishnava Calendar</h3>
-            </div>
-            <div className="item-text">
+            <div className="item-text cursor-pointer">
               <img className="item-img" src={itemImg4} alt="Item4" />
-              <h3 className="text">How to Reach</h3>
+              <h3 
+              onClick={() =>{
+                navigate("/HowToReach")
+                window.scrollTo(0, 0)
+              }}
+              className="text">How to Reach</h3>
             </div>
           </div>
         </div>
@@ -165,7 +172,7 @@ function Footer() {
             <a href="#" style={{ textDecoration: "none" }}
             className="flex justify-center items-center"
             >
-            <Link to="/policies-usage" className="text-white no-underline hover:underline text-[10px]">Policies of usage</Link>
+            <Link to="/policies-usage" className="text-white no-underline hover:underline text-lg">Policies of usage</Link>
             </a>
           </div>
           <div className="d-flex gap-3 justify-content-center">
@@ -213,18 +220,7 @@ function Footer() {
           </div>
         </div>
       </div>
-      <div className="d-flex justify-content-center">
-        <a
-          className="digital-dose"
-          href="https://digitaldose.in/"
-          style={{
-            color: "white",
-            textAlign: "center",
-          }}
-        >
-          Designed & Developed By DigitalDose
-        </a>
-      </div>
+      
      
     </section>
   );

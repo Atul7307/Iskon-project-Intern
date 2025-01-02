@@ -34,6 +34,9 @@ import BookYagna from "./Pages/samskara/BookYagna/BookYagna";
 import Fastival from "./Components/Fastival/Fastival";
 import FormPage from "./Components/Fastival/FormPage";
 import Courses from "./Components/Courses/Courses";
+import HowToReach from "./Pages/How to Reach/HowToReach";
+import QuickDonate from "./Components/Quick Donate/QuickDonate";
+
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
@@ -69,6 +72,8 @@ root.render(
         <Route path="/festival" element={<Fastival />} />
         <Route path="/donation-form/:slug" element={<FormPage />} />
         <Route path="/courses" element={<Courses/>} />
+        <Route path="/HowToReach" element={<HowToReach/>} />
+        <Route path="/QuickDonate" element={<QuickDonate />} />
       </Routes>
     </Router>
   </React.StrictMode>

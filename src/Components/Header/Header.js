@@ -1,11 +1,12 @@
 import React from "react";
 import logo from "./assets/images/logo.png";
-import { NavLink } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars } from "@fortawesome/free-solid-svg-icons";
 import "./Header.css";
 
 const Header = () => {
+  const navigate = useNavigate();
   return (
     <>
       <div className="d-flex pb-2 justify-content-between header sticky top-0 z-50">
@@ -13,7 +14,12 @@ const Header = () => {
           <img src={logo} alt="Iskcon Logo" className="iskcon-logo" />
         </NavLink>
         <div className="d-flex gap-2 align-items-center">
-          <button className="btn donateBtn ml-auto">QUICK DONATE</button>
+          <button 
+          onClick={() => {
+            navigate("/QuickDonate");
+            window.scrollTo(0, 0);
+          }}
+          className="btn donateBtn ml-auto">QUICK DONATE</button>
           <button
             className="navbar-toggler"
             type="button"

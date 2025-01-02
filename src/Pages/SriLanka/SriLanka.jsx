@@ -2,7 +2,6 @@ import React from "react";
 import { NavLink } from "react-router-dom";
 import Header from "../../Components/Header/Header";
 import Footer from "../../Components/Footer/Footer";
-import Page from "./assets/image/page.jpg";
 import whyJoinImg from './assets/image/why-join-img.png';
 import RamayanBanner from './assets/image/RamayanBanner.jpg';
 import explore1 from './assets/image/explore1.jpg';

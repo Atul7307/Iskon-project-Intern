@@ -24,10 +24,10 @@ const ImageSlider = () => {
       img: image1,
       link: "https://www.iskconvjagita4you.org/",
     },
-    {
-      img: image2,
-      link: "/srilanka-ramayana-yatra",
-    },
+    // {
+    //   img: image2,
+    //   link: "/srilanka-ramayana-yatra",
+    // },
   ];
 
   return (

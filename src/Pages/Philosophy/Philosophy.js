@@ -26,10 +26,12 @@ const Philosophy = () => {
                 }}
               />
             </div>
-            <h5 className="headline">
-              Hare Krishna, Hare Krishna, Krishna Krishna, Hare Hare, Hare Rama,
-              Hare Rama, Rama Rama, Hare Hare
-            </h5>
+            <div className="headline">
+              <p>Harer Nāma Harer Nāma</p>
+              <p>Harer Nāmaiva Kevalam</p>
+              <p>Kalau Nāsty Eva Nāsty Eva</p>
+              <p>Nāsty Eva Gatir Anyathā</p>
+            </div>
             <div className="d-flex justify-content-center">
               <img
                 src={img1}
