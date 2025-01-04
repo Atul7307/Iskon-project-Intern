@@ -251,3 +251,22 @@
     line-height: 0px;
   }
 }
+
+
+.lordkrishna{
+  text-align: start;
+}
+.joinkrishna{
+  text-align: start;
+}
+
+@media (max-width: 768px) {
+  .lordkrishna{
+    text-align: center;
+  }
+  .joinkrishna{
+    text-align: center;
+  }
+}
+
+  

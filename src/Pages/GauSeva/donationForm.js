@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import './DonationForm.module.css';
+import './DonationForm.css';
 
 const DonationForm = () => {
   const [formData, setFormData] = useState({

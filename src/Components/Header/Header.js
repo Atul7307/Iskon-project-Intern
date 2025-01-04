@@ -249,6 +249,15 @@ const Header = () => {
                 <span className="dropdown-item">VIGRAH SEVA</span>
               </li>
             </NavLink>
+            <NavLink
+              to="/VaikuntaEkadashi"
+              className="nav-link"
+              activeClassName="active"
+            >
+              <li>
+                <span className="dropdown-item">Vaikunta Ekadashi</span>
+              </li>
+            </NavLink>
           </ul>
           
           <NavLink to="#" className="nav-link" activeClassName="active">
@@ -530,6 +539,11 @@ const Header = () => {
             <NavLink to="/" className="nav-Link" activeClassName="active">
               <li>
                 <span className="dropdown-item">VIGRAH SEVA</span>
+              </li>
+            </NavLink>
+            <NavLink to="/VaikuntaEkadashi" className="nav-Link" activeClassName="active">
+              <li>
+                <span className="dropdown-item">VAIKUNTA EKADASHI</span>
               </li>
             </NavLink>
           </ul>

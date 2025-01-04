@@ -158,8 +158,12 @@ const NewsSlider = () => {
             <img src={largeImage} alt="Large News" className="large-image" />
             <button className="close-button" onClick={closeModal}>
               <FontAwesomeIcon
+              className="bg-[#fff] rounded-full hover:bg-[#000]  hover:text-[#fff] transition m-0"
                 icon={faXmark}
-                style={{ border: "2px solid white", padding: "5px" }}
+                style={{ 
+                  border: "4px solid #f0f0f0",
+                  padding: "5px",
+                }}
               />
             </button>
           </div>

@@ -1,9 +1,7 @@
 import React, { useState } from "react";
-import { NavLink } from "react-router-dom";
-import "./quickdonate.module.css";
+import "./quickdonate.css";
 import Header from "../../Components/Header/Header";
 import Footer from "../../Components/Footer/Footer";
-import bellicon from "./assests/bellicon.png";
 import UpperImageBG from "./assests/lpm1bg.jpg";
 import thirdbg from "./assests/bg3.jpg";
 import barcode1 from "./assests/barcode1.jpg";
@@ -50,12 +48,12 @@ const QuickDonate = () => {
   return (
     <>
       <Header />
-      <div className="bg-[#FEEEDC]">
+      <div className="bg-[#FEEEDC] pt-[2%] ">
         {/* Banner */}
-        <div className="relative">
-          <img src={banner} alt="" />
+        <div className="relative w-full  bg-no-repeat flex items-center justify-center quickdonatebanner" 
+        >
           <h2
-            className="absolute text-[#bc3521] text-8xl font-bold top-[40%] left-[30%]"
+            className=" text-[#bc3521] text-4xl md:text-8xl font-bold "
             style={{
               WebkitTextStroke: "1px white",
               "-webkit-text-stroke": "2px white",
@@ -66,7 +64,7 @@ const QuickDonate = () => {
         </div>
 
         <div className="w-[90%] mx-auto my-10">
-          <p className="text-black text-2xl font-normal font-['Poppins']">
+          <p className="text-black text-lg md:text-2xl font-normal font-['Poppins'] text-justify md:text-center">
             If you would like to make a donation towards a particular area of
             activity, please select an option from below. ISKCON relies entirely
             on voluntary donations and so every donation counts. Please note
@@ -81,10 +79,10 @@ const QuickDonate = () => {
           style={{ backgroundImage: `url(${UpperImageBG})` }}
         >
           <div className="w-[90%] mx-auto flex flex-col md:flex-row  gap-5 ">
-            <div className="w-[30%] ">
+            <div className="w-full md:w-[30%] ">
             <img src={krishna} alt="" className="w-full h-[40%]  mx-auto "/>
             </div>
-            <form onSubmit={handleSubmit} className="w-[70%] mx-auto flex flex-col gap-4">
+            <form onSubmit={handleSubmit} className="w-full md:w-[70%] mx-auto flex flex-col gap-4 ">
               <div className="flex flex-col ">
                 <label htmlFor="name" className="text-black text-[29.11px] font-normal font-['Open Sans']">Name</label>
                 <input
@@ -140,7 +138,7 @@ const QuickDonate = () => {
                   className=" shadow-[0px_2.929403305053711px_14.866720199584961px_0px_rgba(0,0,0,0.25)] ring-1 rounded-2xl focus:outline-none focus:ring focus:ring-blue-200 m-0 ring-[#bc3521]"
                 />
               </div>
-              <div className="flex gap-3 w-full  ">
+              <div className="flex gap-3 w-full flex-col md:flex-row">
               <div className="flex flex-col w-full">
                   <label htmlFor="purpose" className="text-black text-[29.11px] font-normal font-['Open Sans']">Purpose</label>
                   <input
@@ -164,10 +162,10 @@ const QuickDonate = () => {
                   />
                 </div>
               </div>
-              <p className="text-start text-black text-lg font-bold font-['Open Sans']">Please Note : Complete Address with PIN Code is Mandatory</p>
-              <div>
+              <p className="text-start text-black text-bsse md:text-lg font-bold font-['Open Sans']">Please Note : Complete Address with PIN Code is Mandatory</p>
+              <div className="flex justify-center md:justify-normal">
                 <button type="submit" 
-                className="bg-[#C61D21] p-3 rounded-lg font-['Open Sans'] text-white text-2xl "
+                className="bg-[#C61D21] p-3 rounded-lg font-['Open Sans'] text-white text-4xl border border-white m-0"
                 >Donate Now</button>
               </div>
             </form>

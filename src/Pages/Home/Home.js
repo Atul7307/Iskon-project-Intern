@@ -1,4 +1,4 @@
-import React, {  useState } from "react";
+import React, { useState } from "react";
 import "./Home.css";
 import "@fontsource/dm-serif-display";
 import Header from "../../Components/Header/Header";
@@ -90,8 +90,8 @@ function Home() {
             <img src={courseimg} alt="" />
             <div className="w-full  absolute top-[40%] bg-[#b11a1fc3] py-4 flex items-center justify-center">
               <Link to="/courses"
-              onClick={() => window.scrollTo(0, 0)}
-              className=" text-center text-white text-4xl font-semibold font-['Open Sans'] no-underline hover:underline ">
+                onClick={() => window.scrollTo(0, 0)}
+                className=" text-center text-white text-4xl font-semibold font-['Open Sans'] no-underline hover:underline ">
                 Courses
               </Link>
             </div>
@@ -99,9 +99,9 @@ function Home() {
           <div className=" bg-[#c61d21] rounded-[30px] border-8 border-[#c61d21] relative">
             <img src={festivalimg} alt="" />
             <div className="w-full  absolute top-[40%] bg-[#b11a1fc3] py-4 flex items-center justify-center">
-              <Link to="/festival" 
-              onClick={() => window.scrollTo(0, 0)}
-              className=" text-center text-white text-4xl font-semibold font-['Open Sans'] no-underline hover:underline ">
+              <Link to="/festival"
+                onClick={() => window.scrollTo(0, 0)}
+                className=" text-center text-white text-4xl font-semibold font-['Open Sans'] no-underline hover:underline ">
                 Festival
               </Link>
             </div>
@@ -109,9 +109,9 @@ function Home() {
           <div className=" bg-[#c61d21] rounded-[30px] border-8 border-[#c61d21] relative">
             <img src={yatraimg} alt="" />
             <div className="w-full  absolute top-[40%] bg-[#b11a1fc3] py-4 flex items-center justify-center">
-              <Link 
-              onClick={() => window.scrollTo(0, 0)}
-              className=" text-center text-white text-4xl font-semibold font-['Open Sans'] no-underline hover:underline ">
+              <Link
+                onClick={() => window.scrollTo(0, 0)}
+                className=" text-center text-white text-4xl font-semibold font-['Open Sans'] no-underline hover:underline ">
                 Yatra
               </Link>
             </div>
@@ -126,7 +126,7 @@ function Home() {
               background: `url(${lord})`,
               backgroundSize: "cover",
               backgroundPosition: "start",
-              marginTop:"3%"
+              marginTop: "3%"
             }
           }
         >
@@ -155,10 +155,11 @@ function Home() {
                 "-1px -1px 0 #C61D21, 1px -1px 0 #C61D21, -1px 1px 0 #C61D21, 1px 1px 0 #C61D21",
 
             }}
-          ><span className="text-[#600e10]/90 text-2xl md:text-7xl font-normal font-['DM Serif Display'] md:leading-[116px] font-bold block text-start uppercase">Join the family of<br /></span>
-            <span className="text-[#600e10]/90 text-4xl md:text-8xl font-normal font-['DM Serif Display'] md:leading-[116px] font-[750] md:font-extrabold">LORD KRISHNA</span>
+          >
+            <span className="text-[#600e10]/90 text-2xl md:text-7xl font-normal font-['DM Serif Display'] md:leading-[116px] font-bold block  uppercase joinkrishna">Join the family of<br /></span>
+            <p className="text-[#600e10]/90 text-4xl md:text-8xl font-normal font-['DM Serif Display'] md:leading-[116px] font-[750]  md:font-extrabold m-0 lordkrishna">LORD KRISHNA <br /></p>
           </div>
-          <div className="w-[95%] md:w-[45%] grid grid-cols-1 md:grid-cols-2 gap-10 place-content-around my-32">
+          <div className="w-[95%] md:w-[45%] grid grid-cols-1 md:grid-cols-2 gap-10 place-content-around md:my-32">
             {
               datas.map((data) => {
                 return (
@@ -182,7 +183,7 @@ function Home() {
         </div>
 
 
-            {/* Explore more */}
+        {/* Explore more */}
         <div className="discover-more">
           <h1>Explore More</h1>
           <div className="discover-items">
@@ -253,7 +254,7 @@ function Home() {
                       alt="Circle Border"
                       className={`circle ${rotatedIndex === 5 ? "rotate" : ""}`}
                     />
-                    <img src={Sevak} className="inner-image" alt="sevak"/>
+                    <img src={Sevak} className="inner-image" alt="sevak" />
                   </NavLink>
                 </div>
               </div>
@@ -270,12 +271,13 @@ function Home() {
           </div>
         </div>
 
-            {/* Must Watch */}
+        {/* YouTube Slider  */}
         <div className="mustWatch md:pt-4 pb-4">
           <h1>Must Watch</h1>
           <YouTubeSlider />
         </div>
 
+        {/* News Section */}
         <div className="newsSection">
           <h1>
             ISKCON VIJAYAWADA <br /> In the news

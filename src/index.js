@@ -36,6 +36,7 @@ import FormPage from "./Components/Fastival/FormPage";
 import Courses from "./Components/Courses/Courses";
 import HowToReach from "./Pages/How to Reach/HowToReach";
 import QuickDonate from "./Components/Quick Donate/QuickDonate";
+import VaikuntaEkadashi from "./Pages/Vaikunta Ekadashi/VaikuntaEkadashi";
 
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
@@ -74,6 +75,7 @@ root.render(
         <Route path="/courses" element={<Courses/>} />
         <Route path="/HowToReach" element={<HowToReach/>} />
         <Route path="/QuickDonate" element={<QuickDonate />} />
+        <Route path="/VaikuntaEkadashi" element={<VaikuntaEkadashi />} />
       </Routes>
     </Router>
   </React.StrictMode>
