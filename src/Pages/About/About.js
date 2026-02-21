@@ -14,7 +14,7 @@ const About = () => {
       <Header />
       <div className="about-page">
         <MainBanner />
-        <div className="d-flex justify-content-center p-4 ">
+        <div className="d-flex justify-content-center p-4">
           <img src={img} alt="About" className="about" />
         </div>
         <Banner />

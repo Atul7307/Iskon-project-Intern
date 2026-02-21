@@ -295,7 +295,9 @@ const Header = () => {
 
       <div className="hide fixed w-full z-50">
         <div className="pt-2 pb-2 nav-bar">
-          <NavLink exact to="/" className="nav-link" activeClassName="active">
+          <NavLink exact to="/" className="nav-link" activeClassName="active" 
+          onClick={() => window.scrollTo(0, 0)}
+          >
             HOME
           </NavLink>
           <div
@@ -522,6 +524,7 @@ const Header = () => {
               to="/GauSeva"
               className="nav-Link"
               activeClassName="active"
+              onClick={() => window.scrollTo(0, 0)}
             >
               <li>
                 <span className="dropdown-item">GAU SEVA</span>

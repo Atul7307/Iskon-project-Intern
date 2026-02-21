@@ -1,70 +1,110 @@
-# Getting Started with Create React App
+# ISKCON Temple Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive website for ISKCON (International Society for Krishna Consciousness) built with React.js and Tailwind CSS. The site serves as a comprehensive digital platform for the temple — covering information about the organization, its programs, festivals, donations, and community services.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Home Page** — Hero slider, news section, YouTube content slider, quick donate widget, and festival highlights
+- **About ISKCON** — History, philosophy, mission, and founder (Srila Prabhupada) pages
+- **Temple Services** — Arti schedule, Saturday Satsang, and Sunday Feast details
+- **Programs & Courses** — Bhakti Shastri, Bhakti Vriksha, Youth Seminar, Gita For You, Gopala Fun School, Counselling, and Corporate Programmes
+- **Donation & Seva** — Nitya Seva, Gau Seva, Quick Donate, Life Membership, and Food for Life
+- **Festivals** — Festival listings with individual donation forms
+- **Samskaras** — Kirtan booking and Yagna booking
+- **Special Events** — Sri Lanka Ramayana Yatra, Vaikunta Ekadashi
+- **Policies & Legal** — Privacy policy, terms & conditions, return/refund, shipping & delivery, and guidelines
+- **How to Reach** — Interactive map integration (Leaflet / Google Maps)
 
-### `npm start`
+## Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Category | Technologies |
+|---|---|
+| **Framework** | React 18, React Router v6 |
+| **Styling** | Tailwind CSS 3, Bootstrap 5, Styled Components, custom CSS |
+| **UI Components** | React Bootstrap, React Slick carousel, Slick Carousel |
+| **Icons** | React Icons, Font Awesome |
+| **Maps** | Leaflet, React Leaflet, Google Maps API |
+| **Build Tool** | Create React App (react-scripts 5) |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js (v16 or later recommended)
+- npm or yarn
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+# Clone the repository
+git clone https://github.com/<your-username>/iskcon-website.git
+cd iskcon-website
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Install dependencies
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Start the development server
+npm start
+```
 
-### `npm run eject`
+The app will open at [http://localhost:3000](http://localhost:3000).
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Available Scripts
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Command | Description |
+|---|---|
+| `npm start` | Run the development server |
+| `npm run build` | Create an optimized production build in `build/` |
+| `npm test` | Launch the test runner |
+| `npm run lint` | Lint the codebase with ESLint |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+src/
+├── index.js              # App entry point & route definitions
+├── index.css             # Global styles
+├── tailwind.css          # Tailwind CSS entry
+├── Components/
+│   ├── Header/           # Site-wide navigation header
+│   ├── Footer/           # Footer with policy & legal pages
+│   ├── HomeSlider/       # Hero carousel on the home page
+│   ├── NewsSlider/       # News/updates carousel
+│   ├── YtSlider/         # YouTube video slider
+│   ├── Courses/          # Courses listing component
+│   ├── Fastival/         # Festival listing & donation forms
+│   ├── Quick Donate/     # Quick donation widget
+│   └── utils/            # Shared utilities (slugify, etc.)
+└── Pages/
+    ├── Home/             # Landing page
+    ├── About/            # About ISKCON
+    ├── Founder/          # Srila Prabhupada
+    ├── Philosophy/       # ISKCON philosophy
+    ├── Mission/          # Mission & vision
+    ├── MoreAbout/        # Additional info
+    ├── Donate/           # Donation page
+    ├── NityaSeva/        # Nitya Seva donations
+    ├── GauSeva/          # Gau Seva donations
+    ├── FoodForLife/      # Food for Life program
+    ├── Temple/           # Arti, Satsang, Sunday Feast
+    ├── OurProgram/       # Bhakti Shastri, Bhakti Vriksha, etc.
+    ├── BhaktiShastri/    # Bhakti Shastri course
+    ├── BhaktiVriksh/     # Bhakti Vriksha program
+    ├── LifeTimeMembership/
+    ├── SriLanka/         # Sri Lanka Ramayana Yatra
+    ├── samskara/         # Kirtan & Yagna booking
+    ├── Vaikunta Ekadashi/
+    └── How to Reach/     # Map & directions
+```
 
-## Learn More
+## Contributing
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m "Add your feature"`)
+4. Push to the branch (`git push origin feature/your-feature`)
+5. Open a Pull Request
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## License
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is private and maintained for ISKCON temple use.
